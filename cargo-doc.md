@@ -25,4 +25,6 @@ rustdoc-args = ["--cfg", "docsrs"]
 Check it with:
 ```shell
 cargo doc --features tokio --open -Zunstable-options --config build.rustdocflags=[\"--cfg\",\"docsrs\"]
+
+RUSTFLAGS="--cfg=docsrs" RUSTDOCFLAGS="--cfg=docsrs" cargo +nightly doc --open
 ```
